@@ -219,13 +219,6 @@ Visit **http://localhost:5173**
 
 ---
 
-## Resume Description (for your CV)
-
-> **AI Career Portal** | React, Node.js, Express, MongoDB, JWT, Anthropic Claude API  
-> Full-stack career management platform featuring AI-powered resume analysis with ATS scoring and JD keyword matching, a CRUD job application tracker, JWT authentication with persistent sessions, dynamic dashboard with live MongoDB aggregations, and Claude API-powered personalised career roadmaps. Deployed on Vercel + Render with MongoDB Atlas.
-
----
-
 ## License
 
 MIT
